@@ -1,0 +1,10 @@
+[package]
+name = "rawstr4c_rs"
+version = "0.3.0"
+edition = "2024"
+
+[[bin]]
+name = "rawstr4c"
+path = "src/main.rs"
+
+[dependencies]
